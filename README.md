@@ -5,7 +5,6 @@
 - 📫 How to reach me   Email:emmanuelfavour1397@gmail.com
 - 
 https://www.linkedin.com/in/favour-emmanuel-09834230b?utm_source=share_via&utm_content=profile&utm_medium=member_android
-_campaign=share_via&utm_content=profile&utm_medium=android_app
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I create interactive dashboards and visuals, and I'm working on improving my data storytelling skills to effectively communicate complex insights in a clear and compelling way.
 
